@@ -49,13 +49,13 @@ class Solution {
             carry = c;
 
             //append to result
-            result = String.valueOf(r) + result;
+            result = Integer.toString(r) + result;
         }
 
         //this is important
         //dont ignore the remaining carry
         if (carry > 0) {
-            result = String.valueOf(carry) + result;
+            result = Integer.toString(carry) + result;
         }
 
         return result;
